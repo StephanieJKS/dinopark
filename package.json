@@ -1,0 +1,13 @@
+{
+  "name": "dinopark",
+  "version": "1.0.0",
+  "scripts": {
+    "server": "npm start --prefix server",
+    "client": "npm start --prefix client",
+    "start": "npm install && npm install --prefix server && npm install --prefix client && concurrently \"npm run server\" \"npm run client\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0",
+    "prettier": "3.10.2"
+  }
+}
