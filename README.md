@@ -10,7 +10,7 @@ year we lost eight workers. We really want to get that number down.
 - The park is divided into a 16 x 26 grid where zones are labelled A0 - Z16. The letters A-Z represent the columns and the numbers 1-16 represent the rows.
 - Each zone in the grid needs maintenance every 30 days if there has been activity in that zone.
 - Activity in a zone is defined as a dinosaur being present in or moving through the zone.
-- A zone if safe to enter if there are no carnivorous dinosaurs in the zone or if all of the carnivorous dinosaurs in the zone have been fed and are currently digesting their food.
+- A zone is safe to enter if there are no carnivorous dinosaurs in the zone or if all of the carnivorous dinosaurs in the zone have been fed and are currently digesting their food.
 - A zone is dangerous if there are carnivorous dinosaurs in the zone which are not currently digesting their food.
 
 ## Using the application
